@@ -8,6 +8,38 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body id="page-body">
+  <header class="site-header">
+    <div class="brand-mark" aria-hidden="true">CST</div>
+    <div>
+      <p class="eyebrow">IIEST, Shibpur</p>
+      <h1>Computer Science &amp; Technology</h1>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="directory-title">
+      <div>
+        <p class="eyebrow">Faculty directory</p>
+        <h2 id="directory-title">Meet the department</h2>
+        <p class="intro-copy">Explore faculty profiles, research interests, and official contact information.</p>
+      </div>
+      <label class="search-box" for="faculty-search">
+        <span>Search faculty</span>
+        <input id="faculty-search" type="search" placeholder="Type a name..." autocomplete="off">
+      </label>
+    </section>
+
+    <section class="directory" aria-live="polite" aria-label="CST faculty cards">
+      <div id="faculty-grid" class="faculty-grid"></div>
+      <p id="empty-state" class="empty-state" hidden>No faculty matches that search.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Computer Science &amp; Technology, IIEST Shibpur</span>
+    <span>Official information source: iiests.ac.in</span>
+  </footer>
+
   <script src="faculty-data.js"></script>
   <script src="script.js"></script>
 </body>

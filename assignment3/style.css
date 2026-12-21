@@ -336,6 +336,10 @@ h3 {
     background: #fff1e8;
 }
 
+.result-panel[hidden] {
+    display: none;
+}
+
 .result-panel h2 {
     margin: 0;
 }

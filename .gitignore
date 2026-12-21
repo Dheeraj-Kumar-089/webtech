@@ -1,0 +1,10 @@
+# Maven build output
+/assignment6/target/
+
+# Maven Wrapper download cache
+/assignment6/.maven-cache/
+
+
+/assignment6/.idea/
+/assignment6/*.iml
+/assignment6/.vscode/

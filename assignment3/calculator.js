@@ -16,9 +16,10 @@ const getGrade = (marks) => {
 gradeForm.addEventListener("submit", (event) => {
   event.preventDefault();
   const inputs = [...gradeForm.querySelectorAll("input[type='number']")];
+  const hasMissingMark = inputs.some((input) => input.value.trim() === "");
   const marks = inputs.map((input) => Number(input.value));
 
-  if (marks.some((mark) => !Number.isFinite(mark) || mark < 0 || mark > 100)) {
+  if (hasMissingMark || marks.some((mark) => !Number.isFinite(mark) || mark < 0 || mark > 100)) {
     formError.textContent = "Please enter a mark between 0 and 100 for every subject.";
     formError.hidden = false;
     resultPanel.hidden = true;
